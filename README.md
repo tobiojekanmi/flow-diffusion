@@ -106,6 +106,41 @@ python evaluate.py --exp_dir experiments/cifar10_unet_linear_velocity \
 
 ---
 
+## Flow Matching Generated Samples
+
+<table align="center">
+<tr>
+<td align="center">
+<img src="assets/afhq_samples.png" width="400"/>
+<br>
+<b>AFHQ Generated Samples</b>
+</td>
+
+<td align="center">
+<img src="assets/celeba_samples.png" width="400"/>
+<br>
+<b>CELEBA-HQ Generated Samples</b>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="assets/afhq_trajectory.gif" width="400"/>
+<br>
+<b>AFHQ Flow Matching Trajectory</b>
+</td>
+
+<td align="center">
+<img src="assets/celeba_trajectory.gif" width="400"/>
+<br>
+<b>CELEBA-HQ Flow Matching Trajectory</b>
+</td>
+</tr>
+</table>
+
+<p align="center"><i>Figure 1: Flow Matching Samples and Generation Trajectories</i></p>
+
+
 ## Transport Types
 
 Each YAML config specifies `transport.transport_type`:
